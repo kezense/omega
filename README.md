@@ -4,7 +4,7 @@
 
 Omega is a software factory run by AI agents. You hand a product idea to a lead agent as a task. A team of specialised agents plans it, designs it, builds it, reviews it, tests it and secures it. The code is merged only when every check passes. A reporter agent keeps a human in the loop whenever something is in doubt or at risk.
 
-> **Status: idea stage.** This repo does not hold any code yet. The pipeline below is the design the project will be built to. Nothing under [Roadmap](#roadmap) is built.
+> **Status: idea stage..** This repo does not hold any code yet. The pipeline below is the design the project will be built to. Nothing under [Roadmap](#roadmap) is built.
 
 ---
 
